@@ -76,7 +76,7 @@ Müzayede Tabanlı Görev Ataması (Auction Engine). Düğümler, hedefe olan uz
 
 ---
 
-## � INTERACTIVE TACTICAL CONSOLE
+## • INTERACTIVE TACTICAL CONSOLE
 
 Projenin taktiksel yeteneklerini görselleştirmek ve simüle etmek için geliştirilen interaktif panel.
 
